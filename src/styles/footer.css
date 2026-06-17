@@ -1,0 +1,13 @@
+/* styles/footer.css */
+.footer {
+  text-align: center;
+  padding: 30px 20px;
+  opacity: 0.5;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.footer-sub {
+  font-size: 12px;
+  margin-top: 4px;
+}

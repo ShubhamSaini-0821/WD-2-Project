@@ -1,0 +1,56 @@
+/* ===== RESET & BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ===== DARK THEME (default) ===== */
+body.dark {
+  background: #1a1a2e;
+  color: #e0d9c8;
+}
+
+/* ===== LIGHT THEME ===== */
+body.light {
+  background: #f5f0e8;
+  color: #2c2c2c;
+}
+
+/* ===== SHARED CARD STYLE ===== */
+.card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 24px;
+  backdrop-filter: blur(10px);
+  margin: 20px auto;
+  max-width: 600px;
+  width: 90%;
+}
+
+body.light .card {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== BUTTON SHARED ===== */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.03);
+}

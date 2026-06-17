@@ -1,0 +1,33 @@
+.progress-stat {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 10px;
+  opacity: 0.85;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 14px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+body.light .progress-bar-bg {
+  background: #ddd;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(to right, #81c784, #4caf50);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.progress-percent {
+  text-align: right;
+  font-size: 13px;
+  opacity: 0.6;
+}
